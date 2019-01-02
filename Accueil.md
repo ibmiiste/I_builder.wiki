@@ -17,9 +17,9 @@ La première chose qui m'a aidé, c'est d'automatiser cette partie, et cela a do
 
 Un jour, on est amené à travailler sur un projet de A à Z. Si au début il y a peu d'objet, ensuite le produit créé enfle tellement qu'on se rend vite compte que de lancer la commande pour chaque objet devient réellement fastidieux. A ce moment, un écran a été conçu pour lister tous les objets du projet à livrer. En une touche de fonction, on livre le projet complet.
 
-Avec l'arrivée d'iSphere dans les outils à intégrer dans RDi, le pré-compilateur STRPREPRC a été bigrement intéressant à ajouter dans l'écran listant les objets. En plus de la livraison des objets a été ajouté la construction du projet.
+Avec l'arrivée d'iSphere dans les outils à intégrer dans RDi, le pré-compilateur STRPREPRC a été bigrement intéressant à ajouter dans l'écran listant les objets. En plus de la livraison des objets a été créé une fonction de construction du projet.
 
-Pendant que le projet fait son petit bonhomme de chemin, d'autres évolutions sont demandées en parallèle, il a fallu différencier la liste d'objet du projet des autres demandes. Un nouvel écran est apparu permettant de gérer les demandes (appelé lot) et d'appeler la liste des objets de la demande.
+Pendant que le projet fait son petit bonhomme de chemin, d'autres évolutions sont demandées en parallèle, il a fallu différencier la liste d'objet du projet des autres demandes. Un nouvel écran est apparu permettant de gérer les demandes (appelé lot) et d'appeler la liste des objets de l'une d'entre elles.
 
 Au fur et à mesure que les besoins se précisent, d'autres fonctions se sont ajoutées:
 
