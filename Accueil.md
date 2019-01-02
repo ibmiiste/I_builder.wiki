@@ -1,8 +1,8 @@
 # i_Buider - Outil de livraison
 i_Builder est au départ un simple outil de livraison d'objet d'un système i vers un autre i.
 Le principe commun à 2 outils connus : Arcard et MEX ont inspirés cet outil. 
-Au cours des années, j'ai travaillé dans différents environnements de travail, certain avait des outils de versionning comme ARCAD et MEX. Cependant la plupart du temps, aucun outil n'est présent, et nous nous amusons avec SAVF et FTP, retapant les mêmes commandes encore et encore à chaque livraison:
-`    CRTSAVF bibori/savf`  
+Au cours des années, j'ai travaillé dans différents environnements de travail, certain avait des outils de versionning comme ARCAD et MEX. Cependant la plupart du temps, aucun outil n'est présent, et nous nous amusons avec SAVF et FTP, retapant les mêmes commandes encore et encore à chaque livraison:  
+    `CRTSAVF bibori/savf`  
     `SAVOBJ etc...`  
     `FTP xxx.xxx.xxx.xxx`  
       `bin`  
