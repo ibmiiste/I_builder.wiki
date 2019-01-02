@@ -4,14 +4,14 @@ Le principe commun à 2 outils connus : Arcard et MEX ont inspirés cet outil.
 Au cours des années, j'ai travaillé dans différents environnements de travail, certain avait des outils de versionning comme ARCAD et MEX. Cependant la plupart du temps, aucun outil n'est présent, et nous nous amusons avec SAVF et FTP, retapant les mêmes commandes encore et encore à chaque livraison:
 CRTSAVF bibori/savf
 SAVOBJ etc...
-FTP xxx.xxx.xxx.xxx
-  bin
-  Name 1
-  cd Qsys.lib/bibdst.lib
-  Lcd Qsys.lib/bibori.lib
-  Push savf.savf
-  quit
-Dltf bibori/savf
+> FTP xxx.xxx.xxx.xxx
+>   bin
+>   Name 1
+>   cd Qsys.lib/bibdst.lib
+>   Lcd Qsys.lib/bibori.lib
+>   Push savf.savf
+>   quit
+> Dltf bibori/savf
 
 La première chose qui m'a aidé, c'est d'automatiser cette partie, et cela a donné i_Push.
 
