@@ -19,7 +19,7 @@ Un jour, on est amené à travailler sur un projet de A à Z. Si au début il y 
 
 Avec l'arrivée d'iSphere dans les outils à intégrer dans RDi, le pré-compilateur STRPREPRC a été bigrement intéressant à ajouter dans l'écran listant les objets. En plus de la livraison des objets a été créé une fonction de construction du projet.
 
-Pendant que le projet fait son petit bonhomme de chemin, d'autres évolutions sont demandées en parallèle, il a fallu différencier la liste d'objet du projet des autres demandes. Un nouvel écran est apparu permettant de gérer les demandes (appelé lot) et d'appeler la liste des objets de l'une d'entre elles.
+Pendant que le projet faisait son petit bonhomme de chemin, d'autres évolutions sont demandées en parallèle, il a fallu différencier la liste d'objets du projet des autres demandes. Un nouvel écran est apparu permettant de gérer les demandes (appelé lot) et d'appeler la liste des objets de l'une d'entre elles.
 
 Au fur et à mesure que les besoins se précisent, d'autres fonctions se sont ajoutées:
 
