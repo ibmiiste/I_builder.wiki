@@ -23,4 +23,8 @@ Pendant que le projet fait son petit bonhomme de chemin, d'autres évolutions so
 
 Au fur et à mesure que les besoins se précisent, d'autres fonctions se sont ajoutées:
 
-En ce jour du 2 janvier 2018, 
+En ce jour du 2 janvier 2018, l'application permet:
++ de créer un lot d'objet
++ de construire le lot (création des objets constituants le lot)
++ de livrer un lot (Livre les objets du lot sur un autre système)
++ d'appeler un outil de référence croisées appelé X-REF
