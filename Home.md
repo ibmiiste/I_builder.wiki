@@ -1,7 +1,8 @@
-# i_Buider - Outil de livraison
-i_Builder est au départ un simple outil de livraison d'objet d'un système i vers un autre i.
-Le principe commun à 2 outils connus : Arcard et MEX ont inspirés cet outil. 
-Au cours des années, j'ai travaillé dans différents environnements de travail, certain avait des outils de versionning comme ARCAD et MEX. Cependant la plupart du temps, aucun outil n'est présent, et nous nous amusons avec SAVF et FTP, retapant les mêmes commandes encore et encore à chaque livraison:  
+# i_Buider - Delivery tool
+i_Builder is initially a simple tool for delivering objects from one system i to another i.
+The principle common to 2 known tools: Arcard and MEX inspired this tool. 
+Over the years, I have worked in different work environments, some of them had versioning tools like ARCAD and MEX. However, most of the time, no tools are present, and we have fun with SAVF and FTP, retyping the same commands over and over again with each delivery:
+
     `CRTSAVF bibori/savf`  
     `SAVOBJ etc...`  
     `FTP xxx.xxx.xxx.xxx`  
@@ -13,18 +14,18 @@ Au cours des années, j'ai travaillé dans différents environnements de travail
       `quit`  
     `Dltf bibori/savf`  
 
-La première chose qui m'a aidé, c'est d'automatiser cette partie, et cela a donné i_Push.
+The first thing that helped me was to automate this part, and that gave me i_Push.
 
-Un jour, on est amené à travailler sur un projet de A à Z. Si au début il y a peu d'objet, ensuite le produit créé enfle tellement qu'on se rend vite compte que de lancer la commande pour chaque objet devient réellement fastidieux. A ce moment, un écran a été conçu pour lister tous les objets du projet à livrer. En une touche de fonction, on livre le projet complet.
+One day, we had to work on a project from A to Z. If at first there are few objects, then the created product swells so much that you quickly realize that running the command for each object really becomes tedious. At that time, a screen was designed to list all the objects of the project to be delivered. In one touch of a button, the complete project is delivered.
 
-Avec l'arrivée d'iSphere dans les outils à intégrer dans RDi, le pré-compilateur STRPREPRC a été bigrement intéressant à ajouter dans l'écran listant les objets. En plus de la livraison des objets a été créé une fonction de construction du projet.
+With the arrival of iSphere in the tools to be integrated in RDi, the STRPREPRC precompiler was very interesting to add to the screen listing the objects. In addition to the delivery of the objects, a project construction function has been created.
 
-Pendant que le projet faisait son petit bonhomme de chemin, d'autres évolutions sont demandées en parallèle, il a fallu différencier la liste d'objets du projet des autres demandes. Un nouvel écran est apparu permettant de gérer les demandes (appelé lot) et d'appeler la liste des objets de l'une d'entre elles.
+While the project was making its way, other evolutions were requested in parallel, it was necessary to differentiate the list of objects of the project from the other requests. A new screen has appeared to manage the requests (called a batch) and to call up the list of objects in one of them.
 
-Au fur et à mesure que les besoins se précisent, d'autres fonctions se sont ajoutées:
+As the needs became clearer, other functions were added:
 
-En ce jour du 2 janvier 2019, l'application permet:
-+ de créer un lot d'objet
-+ de construire le lot (création des objets constituants le lot)
-+ de livrer un lot (Livre les objets du lot sur un autre système)
-+ d'appeler un outil de référence croisées appelé X-REF
+On this day of January 2, 2019, the application allows:
++ create an object batch
++ to build the batch (creation of the objects constituting the batch)
++ to deliver a batch (delivers the objects of the batch on another system)
++ to call a cross-reference tool called X-REF
